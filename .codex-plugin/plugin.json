@@ -1,0 +1,44 @@
+{
+  "name": "rails-dev-plugin",
+  "version": "2.0.0",
+  "description": "Private team plugin that packages reusable Rails development skills for Codex.",
+  "author": {
+    "name": "ag0os",
+    "url": "https://github.com/ag0os"
+  },
+  "homepage": "https://github.com/ag0os/rails-dev-plugin",
+  "repository": "https://github.com/ag0os/rails-dev-plugin.git",
+  "license": "MIT",
+  "keywords": [
+    "rails",
+    "ruby",
+    "codex",
+    "plugin",
+    "skills",
+    "testing",
+    "architecture",
+    "graphql",
+    "hotwire",
+    "api",
+    "refactoring"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rails Dev Plugin",
+    "shortDescription": "Portable Rails skills for private team use in Codex",
+    "longDescription": "Packages the reusable Rails skills from this repository for Codex, including stack-profile detection, project-convention detection, architecture guidance, testing, Hotwire, GraphQL, API, caching, authentication, and refactoring patterns.",
+    "developerName": "ag0os",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ag0os/rails-dev-plugin",
+    "defaultPrompt": [
+      "Use Rails Dev Plugin to plan a Rails feature that matches this codebase.",
+      "Use Rails Dev Plugin to review this controller and suggest a Rails refactor.",
+      "Use Rails Dev Plugin to propose tests for this Rails change."
+    ],
+    "brandColor": "#C0392B"
+  }
+}
